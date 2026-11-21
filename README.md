@@ -8,10 +8,11 @@ A free, open-source, local-first desktop app for agentic research and knowledge 
 ![Version](https://img.shields.io/badge/version-0.1.0-555555?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)
 ![Desktop](https://img.shields.io/badge/desktop-Windows%20%7C%20macOS-0078D4?style=flat-square)
-![Local-first](https://img.shields.io/badge/data-local--first-555555?style=flat-square)
 ![Microsoft Copilot SDK](https://img.shields.io/badge/agent-Microsoft%20Copilot%20SDK-111827?style=flat-square)
 
-[About](#about) · [Capabilities & Services](#capabilities--services) · [Products & Workflows](#products--workflows) · [Security & Privacy](#security--privacy) · [Documentation](#documentation) · [Alpha release](#alpha-release) · [Community](#community) · [Citation](#citation)
+- [Capabilities & Services](#capabilities--services)
+- [Products & Workflows](#products--workflows)
+- [Security & Privacy](#security--privacy)
 
 ---
 
@@ -22,15 +23,15 @@ AIR Office is your personal AI safety lab in an app, bringing grounded knowledge
 
 https://github.com/user-attachments/assets/2fba87a3-5de3-4c72-8804-43e607348d84
 
-AIR Office is developed by [Gyro Governance Lab](http://gyrogovernance.com/) as part of its work on AI safety and existential risk preparedness.
+> AIR Office is developed by [Gyro Governance Lab](http://gyrogovernance.com/) as part of its work on AI safety and existential risk preparedness.
 
-[Alignment Infrastructure Routes (AIR) Program](http://gyrogovernance.com/#air)
-
-Agentic chat and tool use run on the [Microsoft Copilot SDK](https://github.com/github/copilot-sdk) harness, including bring-your-own-key and local model endpoints.
+- [Alignment Infrastructure Routes (AIR) broader Program](http://gyrogovernance.com/#air)
+- Agentic chat and tool use run on the [Microsoft Copilot SDK](https://github.com/github/copilot-sdk) harness, including bring-your-own-key and local model endpoints.
 
 ### Theory of Change
 
 Mitigating risks from transformative AI requires rapid, high-rigor research and governance, yet capable tooling remains concentrated inside frontier labs while safety practitioners outside them rely on fragmented, cloud-dependent tools that erode human oversight, lack provenance, and expose sensitive work. AIR Office addresses both bottlenecks by putting free, open-source, local-first desktop infrastructure tailored for AI safety and policy workflows within anyone's reach. By integrating grounded knowledge management, automated auditing tools, and structured memory, the workspace prevents AI-induced epistemic drift while keeping humans in final control. Furthermore, its embedded fellowship program and open market allow practitioners across the field to package their methods into reusable community tools, compounding ecosystem capacity and accelerating high-trust safety interventions that would not occur using general-purpose commercial tools.
+
 ---
 
 ## Capabilities & Services
