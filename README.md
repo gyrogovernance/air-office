@@ -23,10 +23,10 @@ AIR Office is your personal AI safety lab in an app, bringing grounded knowledge
 
 https://github.com/user-attachments/assets/2fba87a3-5de3-4c72-8804-43e607348d84
 
-> AIR Office is developed by [Gyro Governance Lab](http://gyrogovernance.com/) as part of its work on AI safety and existential risk preparedness.
+> **AIR Office is developed by [Gyro Governance Lab](http://gyrogovernance.com/) as part of its work on AI safety and existential risk preparedness.**
 
-- [Alignment Infrastructure Routes (AIR) broader Program](http://gyrogovernance.com/#air)
-- Agentic chat and tool use run on the [Microsoft Copilot SDK](https://github.com/github/copilot-sdk) harness, including bring-your-own-key and local model endpoints.
+- [Program: Alignment Infrastructure Routes (AIR)](http://gyrogovernance.com/#air)
+- [AI agent harness: BYOK Microsoft Copilot SDK](https://github.com/github/copilot-sdk).
 
 ### Theory of Change
 
