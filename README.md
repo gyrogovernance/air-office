@@ -2,7 +2,7 @@
 
 # AIR Office
 
-An AI-native desktop workspace for agentic research and knowledge management, built to maximize counterfactual impact in existential risk preparedness and transformative AI safety.
+A free, open-source, local-first desktop app for agentic research and knowledge management, built to strengthen capacity in transformative AI safety and existential risk preparedness.
 
 ![Alpha](https://img.shields.io/badge/release-alpha-0b0c0e?style=flat-square)
 ![Version](https://img.shields.io/badge/version-0.1.0-555555?style=flat-square)
@@ -17,18 +17,20 @@ An AI-native desktop workspace for agentic research and knowledge management, bu
 
 ## About
 
-**Alignment Infrastructure Routes (AIR) Office is human-capacity-building infrastructure for AI safety researchers, engineers, and governance teams working on transformative AI and its consequences. It keeps investigation, writing, review methods, and reusable tools in one durable and user-friendly workplace.**
+AIR Office is your personal AI safety lab in an app, bringing grounded knowledge management, guardrails tooling, and shareable AI agent harness automations into a user-friendly workspace that adapts to your workflow. Designed for scientists, engineers, evaluators, policy teams, and independent researchers working on transformative AI and its consequences, it keeps your work private, structured, and consistent across sessions instead of scattering across disconnected tools. Together, these capabilities democratize access while supporting human capacity building and open infrastructure across the AI safety and governance ecosystem.
+
 
 https://github.com/user-attachments/assets/2fba87a3-5de3-4c72-8804-43e607348d84
 
 AIR Office is developed by [Gyro Governance Lab](http://gyrogovernance.com/) as part of its work on AI safety and existential risk preparedness.
 
+[Alignment Infrastructure Routes (AIR) Program](http://gyrogovernance.com/#air)
+
 Agentic chat and tool use run on the [Microsoft Copilot SDK](https://github.com/github/copilot-sdk) harness, including bring-your-own-key and local model endpoints.
 
 ### Theory of Change
 
-Mitigating risks from transformative AI requires rapid, high-rigor research and governance, yet safety teams currently rely on fragmented, cloud-dependent AI tools that erode human oversight, lack provenance, and expose sensitive work. AIR Office addresses this bottleneck by providing free, open-source, local-first desktop infrastructure tailored for AI safety and policy workflows. By integrating grounded knowledge collections, automated auditing tools, and structured memory, the workspace prevents AI-induced epistemic drift while keeping humans in final control. Furthermore, embedded Fellowship and Market protocols allow independent researchers to package their methods into reusable community tools, compounding ecosystem capacity and accelerating high-trust safety interventions that would not occur using general-purpose commercial tools.
-
+Mitigating risks from transformative AI requires rapid, high-rigor research and governance, yet capable tooling remains concentrated inside frontier labs while safety practitioners outside them rely on fragmented, cloud-dependent tools that erode human oversight, lack provenance, and expose sensitive work. AIR Office addresses both bottlenecks by putting free, open-source, local-first desktop infrastructure tailored for AI safety and policy workflows within anyone's reach. By integrating grounded knowledge management, automated auditing tools, and structured memory, the workspace prevents AI-induced epistemic drift while keeping humans in final control. Furthermore, its embedded fellowship program and open market allow practitioners across the field to package their methods into reusable community tools, compounding ecosystem capacity and accelerating high-trust safety interventions that would not occur using general-purpose commercial tools.
 ---
 
 ## Capabilities & Services
@@ -43,7 +45,7 @@ Mitigating risks from transformative AI requires rapid, high-rigor research and 
 - ⚖️ **Compare.** Run two models side by side on the same prompt.
 - 🔎 **Chat.** Edit local files, search the web, and run AI safety diagnostics directly from the chat interface.
 - 🖼️ **Media.** Generate images and capture microphone or camera input when the work needs it.
-- 🕹️ **Arcade.** Release stress and recover from occupational overburn by playing arcade video games.
+- 🕹️ **Arcade.** Release stress and recover from occupational burnout by playing arcade video games.
 
 |                                                                                          |                                                                                          |
 | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
@@ -116,7 +118,7 @@ Export conversations and notes when you need portable copies. Connecting a folde
 
 ### Release Audit
 
-AIR Office is open source, and its code can be publically inspected. Before a release is accepted, we check the shipped software with open-source tools for secrets that should never ship, known problems in third-party libraries, license and dependency policy issues in native code, and risky patterns in our own source and in shipped Lab skills. A review that did not finish does not count as a clean result. To report a security issue, see [SECURITY.md](SECURITY.md).
+AIR Office is open source, and its code can be publicly inspected. Before a release is accepted, we check the shipped software with open-source tools for secrets that should never ship, known problems in third-party libraries, license and dependency policy issues in native code, and risky patterns in our own source and in shipped Lab skills. A review that did not finish does not count as a clean result. To report a security issue, see [SECURITY.md](SECURITY.md).
 
 The release review uses:
 
@@ -196,3 +198,4 @@ A machine-readable record is also provided in [CITATION.cff](CITATION.cff).
 
 Including framework references does not imply endorsement by their publishers. Third-party software, fonts, artwork, and runtimes are attributed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
+<a href="https://www.opensourcealternatives.to"><img src="https://www.opensourcealternatives.to/badge-osa.svg" alt="As seen on Open Source Alternatives"></a>
